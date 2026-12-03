@@ -1,0 +1,45 @@
+
+import { useNavigate } from 'react-router-dom';
+
+const Inicio = () => {
+    const navigate = useNavigate;
+    return (
+        <div className="inicio">
+        <h2 className="inicio__titulo">Bienvenido a frutivale</h2>
+        <p className="inicio__texto">
+            Explora productos reales traídos desde APIs libres, agrégalos a tu
+            carrito y revisa el resumen de tu compra.
+        </p>
+
+        <div className="inicio__tarjetas">
+            {/* Tarjeta de la Section 1 */}
+            <article className="tarjeta-inicio">
+            <img src={bannerCatalogo} alt="Vista previa del catálogo" />
+            <h3>Catálogo</h3>
+            <button
+                type="button"
+                className="btn btn--primario"
+                onClick={() => navigate('/vitrina')}
+            >
+                Ver vitrina
+            </button>
+            </article>
+
+            {/* Tarjeta de la Section 2 */}
+            <article className="tarjeta-inicio">
+            <img src={bannerCompras} alt="Vista previa del carrito" />
+            <h3>Mis canasta</h3>
+            <button
+                type="button"
+                className="btn btn--secundario"
+                onClick={() => navigate('/compras')}
+            >
+                Ir a mi canasta
+            </button>
+            </article>
+        </div>
+        </div>
+    );
+}
+
+export default Inicio
