@@ -1,5 +1,8 @@
 import { useState, useEffect } from "react"
 
+import { useCarritoStore } from '../store/useCarritoStore.js';
+import { formatearPrecio } from '../utils/formato.js';
+
 const URL = 'https://fakestoreapi.com/products'
 
 const ProductosFetch = () => {
@@ -7,6 +10,7 @@ const ProductosFetch = () => {
     const [productos, setProductos] = useState([]); // datos de la API
     const [cargando, setCargando] = useState(true); // ¿está cargando?
     const [error, setError] = useState(null); // mensaje de error
+    const agregarProducto = useCarritoStore((state) => state.agregarProducto);
 
     useEffect(() => {
         // AbortController permite CANCELAR la petición si el usuario

@@ -4,7 +4,7 @@ import icono2 from "../assets/icono2.jpg";
 import compras from "../assets/compras.webp";
 
 const Inicio = () => {
-    const navigate = useNavigate;
+    const navigate = useNavigate();
     return (
         <div className="inicio">
         <h2 className="inicio__titulo">Bienvenido a frutivale</h2>

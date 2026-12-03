@@ -17,7 +17,7 @@ function SectionCatalogo() {
             <NavLink to="/vitrina" end className="pestanas__item">
             Cargados con fetch
             </NavLink>
-            <NavLink to="/catalogo/axios" className="pestanas__item">
+            <NavLink to="/vitrina/axios" className="pestanas__item">
             Cargados con Axios
             </NavLink>
         </div>

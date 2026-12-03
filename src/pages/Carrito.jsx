@@ -4,7 +4,7 @@ import { useCarritoStore } from '../store/useCarritoStore.js';
 import { formatearPrecio } from '../utils/formato.js';
 
 const Carrito = () => {
-    const navigate = useNavigate;
+    const navigate = useNavigate();
       // Estado y acciones del store (un selector por cada cosa)
     const productos = useCarritoStore((state) => state.productos);
     const sumarCantidad = useCarritoStore((state) => state.sumarCantidad);
@@ -19,7 +19,7 @@ const Carrito = () => {
             <button
             type="button"
             className="btn btn--primario"
-            onClick={() => navigate('/catalogo')}
+            onClick={() => navigate('/vitrina')}
             >
             Ir al catálogo
             </button>

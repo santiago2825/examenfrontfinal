@@ -1,5 +1,5 @@
 
-import { Routes, Route } from 'react-router-dom';
+import { Routes, Route, Navigate } from 'react-router-dom';
 
 // Layout general (estructura estática de la página)
 import Layout from './layouts/Layout.jsx';
@@ -16,23 +16,26 @@ import SectionCatalogo from './Section/SectionCatalogos.jsx';
 function App() {
   return (
     <Routes>
-      {/* Ruta padre: el Layout siempre se ve; su Outlet cambia */}
       <Route path="/" element={<Layout />}>
-        {/* index = lo que se muestra en "/" exactamente */}
         <Route index element={<Inicio />} />
-      </Route>
-      {/* seccion de compras */}
-      <Route path="catalogo" element={<SectionCatalogo />}>
+
+        <Route path="vitrina" element={<SectionCatalogo />}>
           <Route index element={<ProductosFetch />} />
           <Route path="axios" element={<Productosaxios />} />
         </Route>
-        {/* ---------- SECTION 2: COMPRAS ---------- */}
+
         <Route path="compras" element={<SectionCompras />}>
           <Route index element={<Carrito />} />
-          <Route path="resumen" element={<Resumen />} />
-          {/* pagina no encontrado */}
-          <Route path="*" element={<Noencontrado />} />
+          <Route path="pedido" element={<Resumen />} />
         </Route>
+
+        {/* Rutas antiguas, conservadas como alias */}
+        <Route path="catalogo" element={<Navigate to="/vitrina" replace />} />
+        <Route path="catalogo/axios" element={<Navigate to="/vitrina/axios" replace />} />
+        <Route path="compras/resumen" element={<Navigate to="/compras/pedido" replace />} />
+
+        <Route path="*" element={<Noencontrado />} />
+      </Route>
     </Routes>
   );
 }
