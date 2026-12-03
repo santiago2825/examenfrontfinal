@@ -11,7 +11,7 @@
 import { useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 
-import icono from "../assets/logo.svg";
+import icono from "../assets/icono.webp";
 import { useCarritoStore } from "../store/useCarritoStore.js";
 
 function Header() {
