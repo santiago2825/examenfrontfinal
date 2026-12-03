@@ -77,7 +77,7 @@ const ProductosFetch = () => {
     <div>
             <div className="grilla">
             {/* Pintamos cada producto directamente aquí (sin props) */}
-            {productosFiltrados.map((producto) => (
+            {productos.map((producto) => (
                 <article key={producto.id} className="tarjeta">
                 <div className="tarjeta__imagen">
                     <img src={producto.imagen} alt={producto.titulo} loading="lazy" />
