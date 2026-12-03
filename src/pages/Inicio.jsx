@@ -1,5 +1,7 @@
 
 import { useNavigate } from 'react-router-dom';
+import icono2 from "../assets/icono2.jpg";
+import compras from "../assets/compras.webp";
 
 const Inicio = () => {
     const navigate = useNavigate;
@@ -14,7 +16,7 @@ const Inicio = () => {
         <div className="inicio__tarjetas">
             {/* Tarjeta de la Section 1 */}
             <article className="tarjeta-inicio">
-            <img src={bannerCatalogo} alt="Vista previa del catálogo" />
+            <img src={icono2} alt="Vista previa del catálogo" />
             <h3>Catálogo</h3>
             <button
                 type="button"
@@ -27,7 +29,7 @@ const Inicio = () => {
 
             {/* Tarjeta de la Section 2 */}
             <article className="tarjeta-inicio">
-            <img src={bannerCompras} alt="Vista previa del carrito" />
+            <img src={compras} alt="Vista previa del carrito" />
             <h3>Mis canasta</h3>
             <button
                 type="button"
