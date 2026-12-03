@@ -1,7 +1,4 @@
-// ============================================================
-// NoEncontrado.jsx — PÁGINA 404
-// Se muestra cuando la URL no coincide con ninguna ruta (path="*").
-// ============================================================
+// esta es la pagina es para cuando el producto no se encuentra
 import { useNavigate } from 'react-router-dom';
 const Noencontrado = () => {
     const navigate = useNavigate();

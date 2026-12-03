@@ -1,3 +1,4 @@
+// esta pagina es de los productos donde tambien se hace el consumo del api falsa con axios
 import { useState, useEffect } from 'react';
 import axios from 'axios';
 
@@ -44,7 +45,7 @@ const Productosaxios = () => {
 
             // DummyJSON responde { products: [...], total, skip, limit }
             const normalizados = respuesta.data.products.map((p) => ({
-            id: `dj-${p.id}`, // prefijo para no chocar con FakeStore
+            id: `dj-${p.id}`, 
             titulo: p.title,
             precio: p.price,
             imagen: p.thumbnail,

@@ -1,6 +1,6 @@
-// ============================================================
-// Footer.jsx — PIE DE PÁGINA (componente estático)
 
+// Footer.jsx — PIE DE PÁGINA (componente estático)
+//mostranmos los datos del aprendiz
 
 function Footer() {
     const anio = new Date().getFullYear();

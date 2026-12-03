@@ -1,3 +1,4 @@
+// esta pagina es de los productos donde tambien se hace el consumo del api falsa con fetch
 import { useState, useEffect } from "react"
 
 import { useCarritoStore } from '../store/useCarritoStore.js';

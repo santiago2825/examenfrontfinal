@@ -1,4 +1,5 @@
-
+// en la pagina de inicio se muestra dos trajetas de vitrina 
+// y la segunda trajeta de canasta
 import { useNavigate } from 'react-router-dom';
 import icono2 from "../assets/icono2.jpg";
 import compras from "../assets/compras.webp";

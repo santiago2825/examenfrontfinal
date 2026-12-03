@@ -2,8 +2,7 @@
 import { useNavigate, useLocation } from 'react-router-dom';
 
 // Arreglo de configuración: así no repetimos 4 veces el mismo botón.
-//  - exacta: true  -> activo solo si la URL es exactamente esa ruta
-//  - exacta: false -> activo también en sus sub-rutas (/catalogo/axios)
+
     const BOTONES = [
     { texto: 'Inicio', icono: '🏠', ruta: '/', exacta: true },
     { texto: 'vitrina', icono: '🛍️', ruta: '/vitrina', exacta: false },
@@ -25,7 +24,7 @@ function Navbar() {
             <button
             key={boton.ruta}
             type="button"
-            // Clase base + clase de estado activo (CSS puro)
+            // Clase base + clase de estado activo 
             className={`navbar__btn ${estaActivo(boton) ? 'navbar__btn--activo' : ''}`}
             onClick={() => navigate(boton.ruta)}
             >

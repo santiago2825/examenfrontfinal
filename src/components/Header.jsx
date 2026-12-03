@@ -1,4 +1,4 @@
-
+// el componente header es para mostra el titulo de la tienda y tambien el modo carrito
 import { useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 
@@ -7,16 +7,13 @@ import { useCarritoStore } from "../store/useCarritoStore.js";
 
 function Header() {
     const navigate = useNavigate();
-
-
     const totalUnidades = useCarritoStore((state) =>
         state.productos.reduce((acumulado, p) => acumulado + p.cantidad, 0),
     );
-
-
+    //usamos el el hooks de useeffect para mostrar el nombre el titulo en la pestaña del navegador
     useEffect(() => {
         document.title =
-        totalUnidades > 0 ? `(${totalUnidades}) Market SENA` : "Market SENA";
+        totalUnidades > 0 ? `(${totalUnidades}) frutivalle` : "frutivalle";
     }, [totalUnidades]);
 
     return (
