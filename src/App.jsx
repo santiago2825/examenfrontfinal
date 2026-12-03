@@ -10,6 +10,7 @@ import Productosaxios from './pages/Productosaxios.jsx';
 import ProductosFetch from './pages/ProductosFetch.jsx';
 import Resumen from './pages/Resumen.jsx';
 import SectionCompras from './Section/SectionCompras.jsx';
+import SectionCatalogo from './Section/SectionCatalogos.jsx';
 
 
 function App() {
